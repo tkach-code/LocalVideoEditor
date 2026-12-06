@@ -1,20 +1,149 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cutroom · Local video editor</title><link rel="stylesheet" href="/style.css"></head>
-<body><header><strong>Cutroom</strong><nav><button id="open">Open video</button><button id="relink" hidden>Reconnect source</button><button id="project">Open project</button><button id="save" disabled>Save project</button><select id="exportMode" aria-label="MP4 export mode"><option value="fast">Fast · packet copy</option><option value="exact">Exact · re-encode</option></select><button id="export" disabled>Export MP4</button><button id="close" disabled>Close project</button></nav></header>
-<main><section class="workspace"><div class="file-info"><h1 id="name">Local video editor</h1><p id="status" role="status">Open an MP4 to begin editing.</p>
-<div id="verification" hidden><span id="trust"></span> <button id="verify" hidden></button></div>
-</div><section id="exportPanel" hidden aria-label="MP4 export"><p id="exportStatus" role="status"></p><ul id="exportChanges"></ul><div id="changePages" class="pager" hidden><button id="prevChange" aria-label="Previous adjustments">‹</button><output id="changePage"></output><button id="nextChange" aria-label="Next adjustments">›</button></div><button id="writeExport" hidden>Accept and save MP4</button><button id="cancelExport">Cancel export</button></section>
-<div class="monitor"><video id="video" playsinline></video></div>
-<section class="timeline" aria-label="Visual timeline"><div class="timeline-bar"><div class="transport"><button id="play" disabled>Play</button><output id="clock">00:00:00.000</output><span>/</span><output id="length">00:00:00.000</output></div>
-<div class="zoom"><button id="zoomOut" aria-label="Zoom out">−</button><button id="zoomIn" aria-label="Zoom in">+</button><button id="fit">Fit whole video</button></div></div>
-<div id="ruler"></div><div id="strip"><div id="thumbs"></div><div id="joins"></div><div id="selection"></div><button id="inHandle" class="handle" aria-label="Selection start" hidden></button><button id="outHandle" class="handle" aria-label="Selection end" hidden></button><div id="needle"></div></div>
-<input aria-label="Project playhead" id="seek" type="range" min="0" max="0" value="0" step="1" disabled>
-</section></section><aside>
-<div class="panel-tabs" aria-label="Editing panels"><button id="selectTab" aria-pressed="true" aria-controls="cutPanel">Cut selection</button><button id="partsTab" aria-pressed="false" aria-controls="partsPanel">Segments</button></div>
-<section id="cutPanel">
-<div class="endpoints"><div><label for="from">Start (s)</label><input id="from" type="number" step="any" min="0" value="0"><button id="markIn">Mark start (I)</button></div><div><label for="to">End (s)</label><input id="to" type="number" step="any" min="0" value="0"><button id="markOut">Mark end (O)</button></div></div>
-<p id="selectionDuration"></p><div class="edit-actions"><button id="audition" disabled>Preview cut</button><button id="undo" disabled>Undo cut</button><button id="cut" class="primary" disabled>Remove selection</button></div>
-</section>
-<section id="partsPanel" hidden aria-label="Retained segments"><ol id="parts"></ol><div id="partPages" class="pager" hidden><button id="prevPart" aria-label="Previous segments">‹</button><output id="partPage"></output><button id="nextPart" aria-label="Next segments">›</button></div></section></aside></main>
-<input type="file" id="mediaFile" accept="video/mp4,.mp4" hidden><input type="file" id="projectFile" accept=".json,application/json" hidden><script type="module" src="/dist/editor.js"></script></body></html>
-
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cutroom · Local video editor</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <strong>Cutroom</strong>
+      <nav>
+        <button id="open">Open video</button
+        ><button id="relink" hidden>Reconnect source</button
+        ><button id="project">Open project</button
+        ><button id="save" disabled>Save project</button
+        ><select id="exportMode" aria-label="MP4 export mode">
+          <option value="fast">Fast · packet copy</option>
+          <option value="exact">Exact · re-encode</option></select
+        ><button id="export" disabled>Export MP4</button
+        ><button id="close" disabled>Close project</button>
+      </nav>
+    </header>
+    <main>
+      <section class="workspace">
+        <div class="file-info">
+          <h1 id="name">Local video editor</h1>
+          <p id="status" role="status">Open an MP4 to begin editing.</p>
+          <div id="verification" hidden>
+            <span id="trust"></span> <button id="verify" hidden></button>
+          </div>
+        </div>
+        <section id="exportPanel" hidden aria-label="MP4 export">
+          <p id="exportStatus" role="status"></p>
+          <ul id="exportChanges"></ul>
+          <div id="changePages" class="pager" hidden>
+            <button id="prevChange" aria-label="Previous adjustments">‹</button
+            ><output id="changePage"></output
+            ><button id="nextChange" aria-label="Next adjustments">›</button>
+          </div>
+          <button id="writeExport" hidden>Accept and save MP4</button
+          ><button id="cancelExport">Cancel export</button>
+        </section>
+        <div class="monitor"><video id="video" playsinline></video></div>
+        <section class="timeline" aria-label="Visual timeline">
+          <div class="timeline-bar">
+            <div class="transport">
+              <button id="play" disabled>Play</button
+              ><output id="clock">00:00:00.000</output><span>/</span
+              ><output id="length">00:00:00.000</output>
+            </div>
+            <div class="zoom">
+              <button id="zoomOut" aria-label="Zoom out">−</button
+              ><button id="zoomIn" aria-label="Zoom in">+</button
+              ><button id="fit">Fit whole video</button>
+            </div>
+          </div>
+          <div id="ruler"></div>
+          <div id="strip">
+            <div id="thumbs"></div>
+            <div id="joins"></div>
+            <div id="selection"></div>
+            <button
+              id="inHandle"
+              class="handle"
+              aria-label="Selection start"
+              hidden
+            ></button
+            ><button
+              id="outHandle"
+              class="handle"
+              aria-label="Selection end"
+              hidden
+            ></button>
+            <div id="needle"></div>
+          </div>
+          <input
+            aria-label="Project playhead"
+            id="seek"
+            type="range"
+            min="0"
+            max="0"
+            value="0"
+            step="1"
+            disabled
+          />
+        </section>
+      </section>
+      <aside>
+        <div class="panel-tabs" aria-label="Editing panels">
+          <button id="selectTab" aria-pressed="true" aria-controls="cutPanel">
+            Cut selection</button
+          ><button
+            id="partsTab"
+            aria-pressed="false"
+            aria-controls="partsPanel"
+          >
+            Segments
+          </button>
+        </div>
+        <section id="cutPanel">
+          <div class="endpoints">
+            <div>
+              <label for="from">Start (s)</label
+              ><input
+                id="from"
+                type="number"
+                step="any"
+                min="0"
+                value="0"
+              /><button id="markIn">Mark start (I)</button>
+            </div>
+            <div>
+              <label for="to">End (s)</label
+              ><input
+                id="to"
+                type="number"
+                step="any"
+                min="0"
+                value="0"
+              /><button id="markOut">Mark end (O)</button>
+            </div>
+          </div>
+          <p id="selectionDuration"></p>
+          <div class="edit-actions">
+            <button id="audition" disabled>Preview cut</button
+            ><button id="undo" disabled>Undo cut</button
+            ><button id="cut" class="primary" disabled>Remove selection</button>
+          </div>
+        </section>
+        <section id="partsPanel" hidden aria-label="Retained segments">
+          <ol id="parts"></ol>
+          <div id="partPages" class="pager" hidden>
+            <button id="prevPart" aria-label="Previous segments">‹</button
+            ><output id="partPage"></output
+            ><button id="nextPart" aria-label="Next segments">›</button>
+          </div>
+        </section>
+      </aside>
+    </main>
+    <input type="file" id="mediaFile" accept="video/mp4,.mp4" hidden /><input
+      type="file"
+      id="projectFile"
+      accept=".json,application/json"
+      hidden
+    />
+    <script type="module" src="/dist/editor.js"></script>
+  </body>
+</html>

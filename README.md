@@ -22,18 +22,30 @@ Use Docker with Linux containers and GNU Make. Development watch mode requires D
 | `make dev` | Start development in the foreground. Compose syncs edits and recompiles TypeScript. Refresh the browser to see changes. |
 | `make prod` | Build and start the production container in the background. The image contains the server and compiled browser assets. |
 | `make down` | Stop and remove the local editor container. |
-| `make build` | Build both images. Use `make build-dev` or `make build-prod` for one image. |
-| `make push` | Push both locally built images. Use `make push-dev` or `make push-prod` for one image. |
+| `make build` | Build and load the development and production images for both architectures. Requires the containerd image store. Use `make build-dev` or `make build-prod` for one image. |
+| `make push` | Build and publish both multi-platform tags directly to Docker Hub. Use `make push-prod` for just the Portainer image or `make push-dev` for development. |
 
 With Compose alone, run `docker compose up --build -d` for production. Development uses an override file and Compose Watch. [Docker Compose Watch documentation](https://docs.docker.com/compose/how-tos/file-watch/)
 
-Images use the Docker Hub repository `andreytkach/local-cut-editor`. The default tags are `latest` and `latest-dev`. To publish a versioned pair, authenticate with an account that can push to that repository and use the same tag for both commands.
+Each published tag includes `linux/amd64` for Intel and AMD hosts and `linux/arm64` for Raspberry Pi hosts running a 64-bit OS. On the build machine, run `docker buildx inspect --bootstrap` and check that **Platforms** lists both. If you need a multi-platform builder, create one with `docker buildx create --name cutroom-builder --driver docker-container --use`. Docker Desktop includes emulation. [Docker multi-platform builds](https://docs.docker.com/build/building/multi-platform/)
+
+The default tags are `latest` and `latest-dev`. To publish a versioned pair and verify the platforms in the production tag, run:
 
 ```sh
 docker login
-make build TAG=0.1.0
 make push TAG=0.1.0
+docker buildx imagetools inspect andreytkach/local-cut-editor:0.1.0
 ```
+
+### Deploy with Portainer
+
+Use the same production tag on Intel and Raspberry Pi. Docker selects the image for the host architecture when Portainer pulls it.
+
+On a Docker Standalone environment, select **Stacks → Add stack → Web editor**, name the stack `cutroom`, and paste [compose.portainer.yaml](compose.portainer.yaml). Under **Environment variables**, set `TAG` to the production tag you pushed (for example, `0.1.0`). Plain `make push` uses `latest` by default, which is also the stack default. Select **Deploy the stack** and check that the editor container becomes healthy. [Portainer stack documentation](https://docs.portainer.io/user/docker/stacks/add)
+
+The stack binds to `127.0.0.1:3002` on the Docker host. For remote editing, point a host-based HTTPS reverse proxy at `http://127.0.0.1:3002` and open the editor through its HTTPS URL so Chromium can access secure-context APIs. For a proxy on another machine, set `BIND_ADDRESS` to the Docker host's private interface address and restrict the port to the proxy. Set `HOST_PORT` if port 3002 is occupied.
+
+For upgrades, publish a new version tag, change `TAG` in the stack, and redeploy. To roll back, redeploy the previous version tag.
 
 ### Select a cut on the timeline
 

@@ -1,6 +1,8 @@
 export TAG ?= latest
 PROD = docker compose -f compose.yaml
 DEV = $(PROD) -f compose.dev.yaml
+BAKE = docker buildx bake -f compose.yaml --set editor.platform=linux/amd64 --set editor.platform=linux/arm64
+BAKE_DEV = $(BAKE) -f compose.dev.yaml
 
 .PHONY: dev prod down build build-dev build-prod push push-dev push-prod
 
@@ -16,15 +18,15 @@ down:
 build: build-dev build-prod
 
 build-dev:
-	$(DEV) build
+	$(BAKE_DEV) --load editor
 
 build-prod:
-	$(PROD) build
+	$(BAKE) --load editor
 
 push: push-dev push-prod
 
 push-dev:
-	$(DEV) push
+	$(BAKE_DEV) --push editor
 
 push-prod:
-	$(PROD) push
+	$(BAKE) --push editor

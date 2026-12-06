@@ -1,0 +1,25 @@
+services:
+  editor:
+    image: andreytkach/local-cut-editor:${TAG:-latest}
+    pull_policy: always
+    ports:
+      - "3002:3002"
+      # - "${BIND_ADDRESS:-127.0.0.1}:${HOST_PORT:-3002}:3002"
+    restart: unless-stopped
+    init: true
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3002/dist/editor.js').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
