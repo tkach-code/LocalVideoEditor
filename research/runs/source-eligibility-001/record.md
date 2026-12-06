@@ -1,0 +1,7 @@
+# Source eligibility after reconnect
+
+The editor supplies a source to a future export operation through `sourceForExport()`. This returns the connected browser File only after its full verification succeeds. Opening a saved project, pausing verification, a full-content mismatch and closing the project all leave the source ineligible. Granting explicit trust starts verification. The saved project gains replacement provenance when that verification succeeds.
+
+The browser regression used the 24-second, 27,271,724-byte short MP4 on Windows 10.0.26300 and Chromium 159.0.8154.6. It held worker dispatch to exercise the verification controls on a reproducible schedule, then let the actual worker hash the file. The same-size replacement changed one byte outside the three fingerprint samples. It reached provisional preview, failed the original full digest and preserved the saved cut. Reopening a project saved before the original hash finished required explicit trust. Saving again during that operation retained the incomplete state. A later successful verification persisted both the replacement digest and its provenance. Reopening that saved project required another content match.
+
+To reproduce, start the editor and run `node research/runs/source-eligibility-001/browser.cjs .local/fixtures/short.mp4` with Playwright available. The [browser regression](browser.cjs) checks the source returned by the editor at each transition. Standalone export remains a later milestone.

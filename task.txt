@@ -1,0 +1,94 @@
+
+You are an engineer specializing in browser-based multimedia applications. Help me plan a research project and prepare the initial artifacts for building a local video editor that runs in a web browser.
+
+## 1. Objective and reference scenario
+
+A user opens a local MP4 file between 1 and 10 GB, removes 10 seconds from the middle, immediately continues editing, previews the cut, saves the project, and optionally exports a standalone MP4. All processing of the source video takes place on the user’s device.
+
+Use a one-hour recording as the reference case. The user removes the half-open interval [00:23:10, 00:23:20). The expected project duration is 00:59:50. At the cut, playback resumes with the source content at 00:23:20. Undo restores the original sequence.
+
+I want to understand which operations scale with file size, which scale with the number of segments on the timeline, and which depend on how the video is encoded. Break “the editor feels fast” down into independently measurable outcomes.
+
+## 2. First-pass assignment
+
+Investigate available implementations and current primary documentation. Produce an architecture proposal, an experiment plan, and a development backlog. Finish with a specification for a small working prototype that will help us decide how to proceed.
+
+For this first pass, produce documents, diagrams, test scenarios, and a format for recording measurements. Identify the basis for each significant conclusion as documented behavior, an engineering estimate, or an observed experimental result. For any experiment you actually run, record the conditions and link to the run artifact.
+
+If you have access to a repository, inspect it first and follow its existing structure. If the repository is empty, place the materials in `research/`. If you are working entirely in chat, provide the contents of each artifact under its intended filename.
+
+## 3. Working assumptions
+
+For the initial prototype, assume desktop Chromium and a local, indexed MP4 with one H.264 video track and one AAC audio track. Choose the language and libraries on technical grounds. Treat these assumptions as the initial compatibility profile. Record the exact browser version, operating system, and hardware configuration when taking the first measurements.
+
+Distinguish three user-visible outcomes:
+
+1. After the user selects **Cut**, the timeline reflects the edit and can accept the next command.
+2. The user sees and hears a correct transition across the cut.
+3. A finalized, standalone MP4 exists on disk and opens in another player.
+
+Specify editing precision and export precision separately. If fast export requires snapping to safe cut points, the interface must show the actual boundaries and resulting duration before export. Treat frame-accurate export as a separate engineering problem.
+
+## 4. Architecture questions
+
+### Storage and project model
+
+- Where do the source file, edit decisions, media index, thumbnails, temporary data, and exported file live? For each, specify its lifetime, expected size, and cleanup policy.
+- Show a minimal project model with concrete examples before the cut, after the cut, and after undo. Define the time units and interval boundary conventions.
+- Explain how timeline positions map to source positions after several cuts and after segments have been reordered.
+- Describe how a project reopens after a browser restart, how the user can reconnect a source file, and how the editor detects an incorrect or modified source. Account for the cost of verifying the identity of a 10 GB file.
+
+### Opening files and random access
+
+- Trace the path from file selection to the first visible frame. Which data and byte ranges are read at each step? When is the index needed? What changes if the MP4 index is at the end of the file?
+- Identify operations that could silently trigger a full-file read, create a complete copy, or accumulate decoded frames in memory.
+- Propose a way to observe actual bytes read, queue sizes, and resource release. Account for memory outside the JavaScript heap.
+
+### Preview
+
+- Compare a simple prototype using a native video element with an approach that manages decoding and prepares the next segment ahead of time. Identify the measurement that would justify moving to the more complex design.
+- Cover playback across a cut, seeking to an arbitrary position, and rapid scrubbing. How does the editor cancel obsolete work?
+- Explain what happens when the first frame to display in a segment depends on frames before the cut. How are video and audio prepared for the same timeline position?
+
+### Export
+
+- Compare remuxing compressed packets, re-encoding around cuts, and re-encoding the full timeline. For each approach, specify when it applies, the precision it offers, its expected cost, and its behavior when the input is unsupported.
+- Walk through a specific cut inside a long group of pictures. Identify what must be read, what must be decoded, what can be copied, and how to determine where copying can safely resume. Address audio packet boundaries separately.
+- Explain how to write the output incrementally with bounded memory. Account for slow writes, cancellation, insufficient disk space, and what happens to a partially written file.
+- Give a formula for estimating export time from output size and measured end-to-end throughput. Explain how re-encoding affects the estimate. Label numerical examples as estimates until measurements exist.
+
+## 5. First-pass artifacts
+
+Prepare five related artifacts. Give each technical conclusion one primary location and cross-reference it elsewhere.
+
+1. `research/brief.md` — the user scenario, initial prototype scope, assumptions, success criteria, and open questions.
+2. `research/architecture.md` — a data-flow diagram, a worked example of the project model, the architecture options, and the proposed approach. For each significant decision, record the reason and the observation that would justify revisiting it.
+3. `research/experiments.md` — a reproducible procedure, test-file descriptions, an independent method for verifying output, and a run-record template.
+4. `research/measurements.csv` — a header row for future measurements. Include run ID, implementation version, environment, input file, operation, elapsed time, bytes read and written, memory metrics, verification result, and notes. Leave the data rows empty until measurements exist.
+5. `research/backlog.md` — milestones and tasks with dependencies, expected artifacts, and completion criteria. Put the cheapest test capable of disproving the proposed architecture first.
+
+For each selected library, provide the verified version or date consulted, the relevant APIs, and links to official documentation. List the performance assumptions that require measurement.
+
+## 6. Experiment design
+
+Choose a compact set of test files. Where practical, use synthetic video with a visible frame number and a short audio marker near the intended cut. Describe a reproducible generation procedure, the expected file size, and the disk space required. A generation recipe is sufficient for the first pass.
+
+Include the following comparisons:
+
+- A 1 GB file and a 10 GB file with the same number of timeline segments. Explain which source properties you held constant and how remaining differences affect interpretation.
+- A cut at a safe boundary and a cut inside a long group of pictures.
+- A cold open and a repeat run with a warm cache.
+- A single edit and a sequence of edits with undo.
+- Saving the project and exporting a standalone file.
+
+Define the start and end of every timing measurement. For example, measure edit latency from receipt of the command until the updated timeline is visible and ready to accept the next command. Measure preview readiness and completion of disk writes separately.
+
+Propose initial numerical targets for edit latency, playback interruption at a cut, and memory use. Label them as research targets and explain why you chose them. Specify the number of repetitions and how you will report variability. If a metric cannot be observed directly, document the limitation.
+
+Verify exported files with an independent tool. Check duration, frame order immediately before and after the cut, whether any removed content remains, timestamp continuity, and audio-marker position. Define acceptable tolerances for each export mode.
+
+## 7. Final response
+
+Start with a short engineering conclusion and identify the technical question that poses the greatest risk to the project. List the artifacts you produced and the decisions each one supports.
+
+Close with the first experiment I can run. Specify the input file, the action to perform, the metrics to collect, the expected observation, and the result that would cause us to reconsider the architecture. Define the smallest working demonstration worth showing at the end of the first iteration.

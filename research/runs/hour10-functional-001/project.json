@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": {
+    "name": "hour10-functional.mp4",
+    "size": 9998874765,
+    "durationUs": 3600000000,
+    "fingerprint": "c15f239297302e449f0090cbe85b5562f248e78fe54b77f9caca84f67aa84551",
+    "blockDigestV1": "dbe5e5e84d943e5fbb3875fdce5fe692b1fc1226af9fc3ea8aff3ef48018f59a"
+  },
+  "cuts": [
+    [
+      1390000000,
+      1400000000
+    ],
+    [
+      2000000,
+      3000000
+    ]
+  ]
+}

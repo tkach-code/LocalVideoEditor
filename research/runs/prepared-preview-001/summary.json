@@ -1,0 +1,54 @@
+{
+  "seek": {
+    "trials": 20,
+    "preparedSwitches": 0,
+    "correctPairs": 20,
+    "p95": {
+      "visualExcessMs": 59,
+      "quietMs": 80,
+      "relativeAVerrorMs": 16,
+      "markerSpacingExcessMs": 110
+    },
+    "memory": {
+      "cycles": 20,
+      "preparedSwitches": 0,
+      "peakDelta": 584265728,
+      "afterIdleDelta": 385122304,
+      "peakDeltaByProcessType": {
+        "browser": 165076992,
+        "renderer": 407736320,
+        "storage.mojom.StorageService": 4096,
+        "network.mojom.NetworkService": 1003520,
+        "unknown": 0,
+        "audio.mojom.AudioService": 10444800
+      },
+      "unreadableSamples": 2
+    }
+  },
+  "prepared": {
+    "trials": 20,
+    "preparedSwitches": 20,
+    "correctPairs": 20,
+    "p95": {
+      "visualExcessMs": 33,
+      "quietMs": 60,
+      "relativeAVerrorMs": 26,
+      "markerSpacingExcessMs": 70
+    },
+    "memory": {
+      "cycles": 20,
+      "preparedSwitches": 20,
+      "peakDelta": 666083328,
+      "afterIdleDelta": 440651776,
+      "peakDeltaByProcessType": {
+        "browser": 218943488,
+        "renderer": 435978240,
+        "storage.mojom.StorageService": 0,
+        "network.mojom.NetworkService": 786432,
+        "unknown": 0,
+        "audio.mojom.AudioService": 10375168
+      },
+      "unreadableSamples": 1
+    }
+  }
+}

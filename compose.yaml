@@ -1,0 +1,8 @@
+services:
+  editor:
+    image: andreytkach/local-cut-editor:${TAG:-latest}
+    build:
+      context: .
+      target: production
+    ports:
+      - "127.0.0.1:3002:3002"

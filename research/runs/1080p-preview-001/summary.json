@@ -1,0 +1,290 @@
+{
+  "1": {
+    "bytes": 980399665,
+    "sha256": "ef4a3474155c7eeb5f223b2b23a7e67927002401bec40a048f28416add9412da",
+    "p95EditMs": 31.6,
+    "memoryDeltaMiB": 492.1,
+    "afterIdleDeltaMiB": 407.4,
+    "samples": 569,
+    "projectBytes": 401,
+    "captureTrials": 4,
+    "capture": [
+      {
+        "mode": "edit-2",
+        "retainedFrames": true,
+        "visualExcessMs": 44,
+        "quietMs": 70,
+        "markers": 2,
+        "relativeAVerrorMs": 21,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 10,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-3",
+        "retainedFrames": true,
+        "visualExcessMs": 45,
+        "quietMs": 70,
+        "markers": 2,
+        "relativeAVerrorMs": 20,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 10,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-4",
+        "retainedFrames": true,
+        "visualExcessMs": 26,
+        "quietMs": 80,
+        "markers": 2,
+        "relativeAVerrorMs": 25,
+        "markerSpacingExcessMs": 90,
+        "worstLabelError": 10,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit",
+        "retainedFrames": true,
+        "visualExcessMs": 44,
+        "quietMs": 80,
+        "markers": 2,
+        "relativeAVerrorMs": 12,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 10,
+        "closestLabelMargin": 50
+      }
+    ]
+  },
+  "10": {
+    "bytes": 9998874766,
+    "sha256": "b9722955851412f22175a21273c298915889b21c2a706c9f477d95cb8431dd9b",
+    "p95EditMs": 31.4,
+    "memoryDeltaMiB": 552.7,
+    "afterIdleDeltaMiB": 380.1,
+    "samples": 555,
+    "projectBytes": 403,
+    "captureTrials": 20,
+    "capture": [
+      {
+        "mode": "edit-10",
+        "retainedFrames": true,
+        "visualExcessMs": 56,
+        "quietMs": 70,
+        "markers": 2,
+        "relativeAVerrorMs": -2,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-11",
+        "retainedFrames": true,
+        "visualExcessMs": 39,
+        "quietMs": 80,
+        "markers": 2,
+        "relativeAVerrorMs": 15,
+        "markerSpacingExcessMs": 90,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-12",
+        "retainedFrames": true,
+        "visualExcessMs": 54,
+        "quietMs": 90,
+        "markers": 2,
+        "relativeAVerrorMs": 0,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-13",
+        "retainedFrames": true,
+        "visualExcessMs": 54,
+        "quietMs": 80,
+        "markers": 2,
+        "relativeAVerrorMs": -1,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-14",
+        "retainedFrames": true,
+        "visualExcessMs": 49,
+        "quietMs": 80,
+        "markers": 2,
+        "relativeAVerrorMs": 11,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-15",
+        "retainedFrames": true,
+        "visualExcessMs": 49,
+        "quietMs": 80,
+        "markers": 2,
+        "relativeAVerrorMs": 8,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-16",
+        "retainedFrames": true,
+        "visualExcessMs": 51,
+        "quietMs": 70,
+        "markers": 2,
+        "relativeAVerrorMs": 6,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-17",
+        "retainedFrames": true,
+        "visualExcessMs": 56,
+        "quietMs": 70,
+        "markers": 2,
+        "relativeAVerrorMs": 9,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-18",
+        "retainedFrames": true,
+        "visualExcessMs": 57,
+        "quietMs": 80,
+        "markers": 2,
+        "relativeAVerrorMs": 15,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-19",
+        "retainedFrames": true,
+        "visualExcessMs": 56,
+        "quietMs": 100,
+        "markers": 2,
+        "relativeAVerrorMs": 5,
+        "markerSpacingExcessMs": 130,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-2",
+        "retainedFrames": true,
+        "visualExcessMs": 102,
+        "quietMs": 130,
+        "markers": 2,
+        "relativeAVerrorMs": 2,
+        "markerSpacingExcessMs": 150,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-20",
+        "retainedFrames": true,
+        "visualExcessMs": 57,
+        "quietMs": 70,
+        "markers": 2,
+        "relativeAVerrorMs": 5,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-3",
+        "retainedFrames": true,
+        "visualExcessMs": 120,
+        "quietMs": 160,
+        "markers": 2,
+        "relativeAVerrorMs": -5,
+        "markerSpacingExcessMs": 190,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-4",
+        "retainedFrames": true,
+        "visualExcessMs": 56,
+        "quietMs": 90,
+        "markers": 2,
+        "relativeAVerrorMs": 3,
+        "markerSpacingExcessMs": 130,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-5",
+        "retainedFrames": true,
+        "visualExcessMs": 123,
+        "quietMs": 150,
+        "markers": 2,
+        "relativeAVerrorMs": 0,
+        "markerSpacingExcessMs": 190,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-6",
+        "retainedFrames": true,
+        "visualExcessMs": 112,
+        "quietMs": 150,
+        "markers": 2,
+        "relativeAVerrorMs": 13,
+        "markerSpacingExcessMs": 170,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-7",
+        "retainedFrames": true,
+        "visualExcessMs": 60,
+        "quietMs": 90,
+        "markers": 2,
+        "relativeAVerrorMs": -1,
+        "markerSpacingExcessMs": 110,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-8",
+        "retainedFrames": true,
+        "visualExcessMs": 51,
+        "quietMs": 90,
+        "markers": 2,
+        "relativeAVerrorMs": 1,
+        "markerSpacingExcessMs": 130,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit-9",
+        "retainedFrames": true,
+        "visualExcessMs": 40,
+        "quietMs": 80,
+        "markers": 2,
+        "relativeAVerrorMs": 7,
+        "markerSpacingExcessMs": 90,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      },
+      {
+        "mode": "edit",
+        "retainedFrames": true,
+        "visualExcessMs": 127,
+        "quietMs": 150,
+        "markers": 2,
+        "relativeAVerrorMs": 7,
+        "markerSpacingExcessMs": 190,
+        "worstLabelError": 8,
+        "closestLabelMargin": 50
+      }
+    ]
+  }
+}

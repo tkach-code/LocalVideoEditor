@@ -1,0 +1,36 @@
+[
+  {
+    "file": "hour1-1080.mp4",
+    "cycles": 20,
+    "switches": 20,
+    "peakDeltaBytes": 628097024,
+    "afterIdleDeltaBytes": 371822592,
+    "peakDeltaByRoleBytes": {
+      "browser": 3792896,
+      "audio.mojom.AudioService": 10383360,
+      "renderer": 342011904,
+      "storage.mojom.StorageService": 0,
+      "network.mojom.NetworkService": 1142784,
+      "GPU": 270766080,
+      "unclassified": 0
+    },
+    "unreadableSamples": 0
+  },
+  {
+    "file": "hour10-1080.mp4",
+    "cycles": 20,
+    "switches": 20,
+    "peakDeltaBytes": 731549696,
+    "afterIdleDeltaBytes": 374587392,
+    "peakDeltaByRoleBytes": {
+      "browser": 1966080,
+      "audio.mojom.AudioService": 10227712,
+      "renderer": 409063424,
+      "storage.mojom.StorageService": 0,
+      "network.mojom.NetworkService": 249856,
+      "GPU": 310042624,
+      "unclassified": 0
+    },
+    "unreadableSamples": 0
+  }
+]

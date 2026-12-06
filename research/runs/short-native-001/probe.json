@@ -1,0 +1,427 @@
+{
+  "browser": "159.0.8154.6",
+  "rows": [
+    {
+      "cut": false,
+      "before": 174,
+      "after": 175,
+      "excessMs": 10,
+      "missedCallbacks": 0
+    },
+    {
+      "status": "done",
+      "samples": [
+        {
+          "id": 151,
+          "display": 590.3,
+          "count": 3
+        },
+        {
+          "id": 152,
+          "display": 656.9,
+          "count": 4
+        },
+        {
+          "id": 153,
+          "display": 706.9,
+          "count": 5
+        },
+        {
+          "id": 154,
+          "display": 740.3,
+          "count": 6
+        },
+        {
+          "id": 155,
+          "display": 790.3,
+          "count": 7
+        },
+        {
+          "id": 156,
+          "display": 823.6,
+          "count": 8
+        },
+        {
+          "id": 157,
+          "display": 857,
+          "count": 9
+        },
+        {
+          "id": 158,
+          "display": 906.9,
+          "count": 10
+        },
+        {
+          "id": 159,
+          "display": 940.3,
+          "count": 11
+        },
+        {
+          "id": 160,
+          "display": 990.3,
+          "count": 12
+        },
+        {
+          "id": 161,
+          "display": 1023.6,
+          "count": 13
+        },
+        {
+          "id": 162,
+          "display": 1056.9,
+          "count": 14
+        },
+        {
+          "id": 163,
+          "display": 1107,
+          "count": 15
+        },
+        {
+          "id": 164,
+          "display": 1140.3,
+          "count": 16
+        },
+        {
+          "id": 165,
+          "display": 1190.2,
+          "count": 17
+        },
+        {
+          "id": 166,
+          "display": 1223.6,
+          "count": 18
+        },
+        {
+          "id": 167,
+          "display": 1256.9,
+          "count": 19
+        },
+        {
+          "id": 168,
+          "display": 1306.9,
+          "count": 20
+        },
+        {
+          "id": 169,
+          "display": 1340.2,
+          "count": 21
+        },
+        {
+          "id": 170,
+          "display": 1390.2,
+          "count": 22
+        },
+        {
+          "id": 171,
+          "display": 1423.6,
+          "count": 23
+        },
+        {
+          "id": 172,
+          "display": 1456.9,
+          "count": 24
+        },
+        {
+          "id": 173,
+          "display": 1507,
+          "count": 25
+        },
+        {
+          "id": 174,
+          "display": 1540.3,
+          "count": 26
+        },
+        {
+          "id": 175,
+          "display": 1590.3,
+          "count": 27
+        },
+        {
+          "id": 176,
+          "display": 1623.6,
+          "count": 28
+        },
+        {
+          "id": 177,
+          "display": 1656.9,
+          "count": 29
+        },
+        {
+          "id": 178,
+          "display": 1706.9,
+          "count": 30
+        },
+        {
+          "id": 179,
+          "display": 1740.2,
+          "count": 31
+        },
+        {
+          "id": 180,
+          "display": 1790.3,
+          "count": 32
+        },
+        {
+          "id": 181,
+          "display": 1823.6,
+          "count": 33
+        },
+        {
+          "id": 182,
+          "display": 1856.9,
+          "count": 34
+        },
+        {
+          "id": 183,
+          "display": 1906.9,
+          "count": 35
+        },
+        {
+          "id": 184,
+          "display": 1940.3,
+          "count": 36
+        },
+        {
+          "id": 185,
+          "display": 1990.2,
+          "count": 37
+        },
+        {
+          "id": 186,
+          "display": 2023.6,
+          "count": 38
+        },
+        {
+          "id": 187,
+          "display": 2056.9,
+          "count": 39
+        },
+        {
+          "id": 188,
+          "display": 2106.9,
+          "count": 40
+        },
+        {
+          "id": 189,
+          "display": 2140.3,
+          "count": 41
+        }
+      ]
+    },
+    {
+      "operation": "cut",
+      "paintProxyMs": 29.899999998509884
+    },
+    {
+      "cut": true,
+      "before": 174,
+      "after": 425,
+      "excessMs": -9.900000000000091,
+      "missedCallbacks": 0
+    },
+    {
+      "status": "done",
+      "samples": [
+        {
+          "id": 151,
+          "display": 2323.6,
+          "count": 43
+        },
+        {
+          "id": 152,
+          "display": 2373.6,
+          "count": 44
+        },
+        {
+          "id": 153,
+          "display": 2406.9,
+          "count": 45
+        },
+        {
+          "id": 154,
+          "display": 2456.9,
+          "count": 46
+        },
+        {
+          "id": 155,
+          "display": 2490.2,
+          "count": 47
+        },
+        {
+          "id": 156,
+          "display": 2523.6,
+          "count": 48
+        },
+        {
+          "id": 157,
+          "display": 2573.5,
+          "count": 49
+        },
+        {
+          "id": 158,
+          "display": 2606.9,
+          "count": 50
+        },
+        {
+          "id": 159,
+          "display": 2656.9,
+          "count": 51
+        },
+        {
+          "id": 160,
+          "display": 2690.2,
+          "count": 52
+        },
+        {
+          "id": 161,
+          "display": 2723.6,
+          "count": 53
+        },
+        {
+          "id": 162,
+          "display": 2773.5,
+          "count": 54
+        },
+        {
+          "id": 163,
+          "display": 2806.9,
+          "count": 55
+        },
+        {
+          "id": 164,
+          "display": 2856.8,
+          "count": 56
+        },
+        {
+          "id": 165,
+          "display": 2890.2,
+          "count": 57
+        },
+        {
+          "id": 166,
+          "display": 2923.5,
+          "count": 58
+        },
+        {
+          "id": 167,
+          "display": 2973.5,
+          "count": 59
+        },
+        {
+          "id": 168,
+          "display": 3006.8,
+          "count": 60
+        },
+        {
+          "id": 169,
+          "display": 3056.8,
+          "count": 61
+        },
+        {
+          "id": 170,
+          "display": 3090.2,
+          "count": 62
+        },
+        {
+          "id": 171,
+          "display": 3123.6,
+          "count": 63
+        },
+        {
+          "id": 172,
+          "display": 3173.6,
+          "count": 64
+        },
+        {
+          "id": 173,
+          "display": 3206.8,
+          "count": 65
+        },
+        {
+          "id": 174,
+          "display": 3256.9,
+          "count": 66
+        },
+        {
+          "id": 425,
+          "display": 3287,
+          "count": 67
+        },
+        {
+          "id": 426,
+          "display": 3390.2,
+          "count": 68
+        },
+        {
+          "id": 427,
+          "display": 3440.2,
+          "count": 69
+        },
+        {
+          "id": 428,
+          "display": 3473.5,
+          "count": 70
+        },
+        {
+          "id": 429,
+          "display": 3523.6,
+          "count": 71
+        },
+        {
+          "id": 430,
+          "display": 3556.8,
+          "count": 72
+        },
+        {
+          "id": 431,
+          "display": 3590.2,
+          "count": 73
+        },
+        {
+          "id": 432,
+          "display": 3640.1,
+          "count": 74
+        },
+        {
+          "id": 433,
+          "display": 3673.5,
+          "count": 75
+        },
+        {
+          "id": 434,
+          "display": 3723.5,
+          "count": 76
+        },
+        {
+          "id": 435,
+          "display": 3756.8,
+          "count": 77
+        },
+        {
+          "id": 436,
+          "display": 3790.1,
+          "count": 78
+        },
+        {
+          "id": 437,
+          "display": 3840.2,
+          "count": 79
+        },
+        {
+          "id": 438,
+          "display": 3873.5,
+          "count": 80
+        },
+        {
+          "id": 439,
+          "display": 3923.5,
+          "count": 81
+        }
+      ]
+    },
+    {
+      "operation": "undo",
+      "paintProxyMs": 29.600000001490116
+    }
+  ]
+}

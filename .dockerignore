@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!tsconfig.json
+!src/
+!src/**
+!serve.mjs
+!index.html
+!style.css
+!preview-worker.js

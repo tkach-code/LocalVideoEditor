@@ -1,0 +1,39 @@
+{
+  "freeBytes": 93929689088,
+  "fixtures": [
+    {
+      "name": "hour1-1080.mp4",
+      "bytes": 980399665,
+      "stream": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "25/1",
+        "time_base": "1/12800",
+        "duration": "3600.000000",
+        "nb_frames": "90000"
+      },
+      "packetCount": 90000,
+      "syncFrames": 704,
+      "fullGopFrames": 128,
+      "finalGopFrames": 16
+    },
+    {
+      "name": "hour10-1080.mp4",
+      "bytes": 9998874766,
+      "stream": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "25/1",
+        "time_base": "1/12800",
+        "duration": "3600.000000",
+        "nb_frames": "90000"
+      },
+      "packetCount": 90000,
+      "syncFrames": 704,
+      "fullGopFrames": 128,
+      "finalGopFrames": 16
+    }
+  ]
+}

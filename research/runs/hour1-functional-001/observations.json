@@ -1,0 +1,284 @@
+{
+  "trials": [
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.6000000014901161,
+      "paintProxyMs": 39.899999998509884,
+      "trust": "Verifying source… 4%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.20000000298023224,
+      "paintProxyMs": 28.899999998509884,
+      "trust": "Verifying source… 5%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.19999999552965164,
+      "paintProxyMs": 31.399999998509884,
+      "trust": "Verifying source… 6%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.19999999552965164,
+      "paintProxyMs": 33.29999999701977,
+      "trust": "Verifying source… 7%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.29999999701976776,
+      "paintProxyMs": 22.399999998509884,
+      "trust": "Verifying source… 8%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.10000000149011612,
+      "paintProxyMs": 33.30000000447035,
+      "trust": "Verifying source… 8%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.20000000298023224,
+      "paintProxyMs": 28,
+      "trust": "Verifying source… 9%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.20000000298023224,
+      "paintProxyMs": 28.80000000447035,
+      "trust": "Verifying source… 10%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.30000000447034836,
+      "paintProxyMs": 30.100000001490116,
+      "trust": "Verifying source… 11%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.20000000298023224,
+      "paintProxyMs": 30.5,
+      "trust": "Verifying source… 12%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.30000000447034836,
+      "paintProxyMs": 30.100000001490116,
+      "trust": "Verifying source… 13%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.30000000447034836,
+      "paintProxyMs": 33.80000000447035,
+      "trust": "Verifying source… 14%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.10000000149011612,
+      "paintProxyMs": 29.100000001490116,
+      "trust": "Verifying source… 14%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.20000000298023224,
+      "paintProxyMs": 30.700000002980232,
+      "trust": "Verifying source… 15%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.19999999552965164,
+      "paintProxyMs": 35.29999999701977,
+      "trust": "Verifying source… 16%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.29999999701976776,
+      "paintProxyMs": 28.69999999552965,
+      "trust": "Verifying source… 17%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.19999999552965164,
+      "paintProxyMs": 35,
+      "trust": "Verifying source… 18%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.19999999552965164,
+      "paintProxyMs": 31,
+      "trust": "Verifying source… 19%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.29999999701976776,
+      "paintProxyMs": 33.899999998509884,
+      "trust": "Verifying source… 20%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "bufferBytes": 0,
+      "commitMs": 0.30000000447034836,
+      "paintProxyMs": 20.600000001490116,
+      "trust": "Verifying source… 20%"
+    }
+  ],
+  "seeks": [
+    {
+      "time": 1,
+      "frame": 25,
+      "elapsedMs": 32.29999999701977
+    },
+    {
+      "time": 1800,
+      "frame": 45000,
+      "elapsedMs": 31.799999997019768
+    },
+    {
+      "time": 3599,
+      "frame": 89975,
+      "elapsedMs": 43.5
+    }
+  ],
+  "errors": [],
+  "browser": "159.0.8154.6",
+  "splice": [
+    [
+      34740,
+      1082.2
+    ],
+    [
+      34741,
+      1209.7
+    ],
+    [
+      34742,
+      1259.6
+    ],
+    [
+      34743,
+      1292.9
+    ],
+    [
+      34744,
+      1342.9
+    ],
+    [
+      34745,
+      1376.3
+    ],
+    [
+      34746,
+      1409.6
+    ],
+    [
+      34747,
+      1459.6
+    ],
+    [
+      34748,
+      1492.9
+    ],
+    [
+      34749,
+      1543
+    ],
+    [
+      35000,
+      1540.2
+    ],
+    [
+      35001,
+      1643
+    ],
+    [
+      35002,
+      1692.9
+    ],
+    [
+      35003,
+      1726.3
+    ],
+    [
+      35004,
+      1776.3
+    ],
+    [
+      35005,
+      1809.6
+    ],
+    [
+      35006,
+      1842.9
+    ],
+    [
+      35007,
+      1892.9
+    ],
+    [
+      35008,
+      1926.3
+    ],
+    [
+      35009,
+      1976.2
+    ],
+    [
+      35010,
+      2009.6
+    ],
+    [
+      35011,
+      2043
+    ],
+    [
+      35012,
+      2092.9
+    ],
+    [
+      35013,
+      2126.2
+    ]
+  ],
+  "spliceCallbackCheck": true,
+  "projectBytes": 407,
+  "restartUndo": "passed"
+}

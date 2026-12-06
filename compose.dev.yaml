@@ -1,0 +1,32 @@
+services:
+  editor:
+    image: andreytkach/local-cut-editor:${TAG:-latest}-dev
+    build:
+      target: development
+    develop:
+      watch:
+        - action: sync+exec
+          path: ./src
+          target: /app/src
+          exec:
+            command: npm run build
+        - action: sync
+          path: ./index.html
+          target: /app/index.html
+        - action: sync
+          path: ./style.css
+          target: /app/style.css
+        - action: sync
+          path: ./preview-worker.js
+          target: /app/preview-worker.js
+        - action: sync+restart
+          path: ./serve.mjs
+          target: /app/serve.mjs
+        - action: rebuild
+          path: ./tsconfig.json
+        - action: rebuild
+          path: ./package.json
+        - action: rebuild
+          path: ./package-lock.json
+        - action: rebuild
+          path: ./Dockerfile

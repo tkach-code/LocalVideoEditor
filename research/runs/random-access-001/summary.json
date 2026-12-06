@@ -1,0 +1,1074 @@
+{
+  "random-primary": {
+    "previewURL": "http://127.0.0.1:4173",
+    "cachePreparation": "uncontrolled",
+    "groups": [
+      {
+        "sizeGB": 1,
+        "phase": "fresh-browser",
+        "attempted": 20,
+        "failures": 0,
+        "openMs": {
+          "n": 20,
+          "minimum": 316.3999999985099,
+          "median": 400.79999999925496,
+          "maximum": 462.30000000298025,
+          "p95": 443.2
+        },
+        "seekMs": {
+          "1": {
+            "n": 20,
+            "minimum": 68.80000000447035,
+            "median": 84.19999999925494,
+            "maximum": 147.39999999850988,
+            "p95": 122
+          },
+          "1800": {
+            "n": 20,
+            "minimum": 116.60000000149012,
+            "median": 132.0000000037253,
+            "maximum": 149.09999999403954,
+            "p95": 145.5
+          },
+          "3599": {
+            "n": 20,
+            "minimum": 219.60000000149012,
+            "median": 231.10000000149012,
+            "maximum": 240.80000000447035,
+            "p95": 239.19999999552965
+          }
+        },
+        "volumeReadBytes": {
+          "n": 20,
+          "minimum": 0,
+          "median": 0.0,
+          "maximum": 0,
+          "p95": 0
+        },
+        "sampledPeakDelta": null
+      },
+      {
+        "sizeGB": 1,
+        "phase": "immediate-reopen",
+        "attempted": 20,
+        "failures": 0,
+        "openMs": {
+          "n": 20,
+          "minimum": 70.60000000596051,
+          "median": 72.70000000000005,
+          "maximum": 89.56599999552964,
+          "p95": 87.59999999701972
+        },
+        "seekMs": {
+          "1": {
+            "n": 20,
+            "minimum": 19.399999998509884,
+            "median": 30.149999998509884,
+            "maximum": 31.80000000447035,
+            "p95": 31.30000000447035
+          },
+          "1800": {
+            "n": 20,
+            "minimum": 135.10000000149012,
+            "median": 137.0,
+            "maximum": 150.30000000447035,
+            "p95": 149.70000000298023
+          },
+          "3599": {
+            "n": 20,
+            "minimum": 214.69999999552965,
+            "median": 230.89999999850988,
+            "maximum": 245.60000000149012,
+            "p95": 245.39999999850988
+          }
+        },
+        "volumeReadBytes": {
+          "n": 20,
+          "minimum": 0,
+          "median": 0.0,
+          "maximum": 4096,
+          "p95": 0
+        },
+        "sampledPeakDelta": null
+      },
+      {
+        "sizeGB": 10,
+        "phase": "fresh-browser",
+        "attempted": 20,
+        "failures": 0,
+        "openMs": {
+          "n": 20,
+          "minimum": 350.8,
+          "median": 393.75000000298024,
+          "maximum": 482.29999999850986,
+          "p95": 464.70000000298023
+        },
+        "seekMs": {
+          "1": {
+            "n": 20,
+            "minimum": 75.19999999552965,
+            "median": 92.35000000149012,
+            "maximum": 133.20000000298023,
+            "p95": 124.79999999701977
+          },
+          "1800": {
+            "n": 20,
+            "minimum": 112.19999999552965,
+            "median": 128.94999999925494,
+            "maximum": 151.59999999403954,
+            "p95": 136.19999999552965
+          },
+          "3599": {
+            "n": 20,
+            "minimum": 214.70000000298023,
+            "median": 227.2499999962747,
+            "maximum": 231.80000000447035,
+            "p95": 230.80000000447035
+          }
+        },
+        "volumeReadBytes": {
+          "n": 20,
+          "minimum": 0,
+          "median": 0.0,
+          "maximum": 8192,
+          "p95": 0
+        },
+        "sampledPeakDelta": null
+      },
+      {
+        "sizeGB": 10,
+        "phase": "immediate-reopen",
+        "attempted": 20,
+        "failures": 0,
+        "openMs": {
+          "n": 20,
+          "minimum": 70.96599999850991,
+          "median": 87.44999999925494,
+          "maximum": 89.86600000149008,
+          "p95": 89.70000000596042
+        },
+        "seekMs": {
+          "1": {
+            "n": 20,
+            "minimum": 18,
+            "median": 29.300000000745058,
+            "maximum": 32.100000001490116,
+            "p95": 31.200000002980232
+          },
+          "1800": {
+            "n": 20,
+            "minimum": 135.59999999403954,
+            "median": 138.30000000074506,
+            "maximum": 143.10000000149012,
+            "p95": 142.80000000447035
+          },
+          "3599": {
+            "n": 20,
+            "minimum": 224.70000000298023,
+            "median": 229.30000000447035,
+            "maximum": 231,
+            "p95": 230.70000000298023
+          }
+        },
+        "volumeReadBytes": {
+          "n": 20,
+          "minimum": 0,
+          "median": 0.0,
+          "maximum": 0,
+          "p95": 0
+        },
+        "sampledPeakDelta": null
+      }
+    ]
+  },
+  "random-uncached": {
+    "previewURL": "http://127.0.0.1:4173",
+    "cachePreparation": "fresh unbuffered copy",
+    "groups": [
+      {
+        "sizeGB": 1,
+        "phase": "fresh-browser",
+        "attempted": 20,
+        "failures": 0,
+        "openMs": {
+          "n": 20,
+          "minimum": 319.9,
+          "median": 425.65,
+          "maximum": 9848.09999999553,
+          "p95": 1012.8999999985099
+        },
+        "seekMs": {
+          "1": {
+            "n": 20,
+            "minimum": 51,
+            "median": 77.44999999925494,
+            "maximum": 135.89999999850988,
+            "p95": 129.60000000149012
+          },
+          "1800": {
+            "n": 20,
+            "minimum": 122.89999999850988,
+            "median": 145.35000000149012,
+            "maximum": 577.6000000014901,
+            "p95": 465
+          },
+          "3599": {
+            "n": 20,
+            "minimum": 214.89999999850988,
+            "median": 232.25,
+            "maximum": 722.5,
+            "p95": 447.29999999701977
+          }
+        },
+        "volumeReadBytes": {
+          "n": 20,
+          "minimum": 15099904,
+          "median": 106014720.0,
+          "maximum": 165128192,
+          "p95": 114927616
+        },
+        "sampledPeakDelta": null
+      },
+      {
+        "sizeGB": 1,
+        "phase": "immediate-reopen",
+        "attempted": 20,
+        "failures": 0,
+        "openMs": {
+          "n": 20,
+          "minimum": 70.9999999955296,
+          "median": 75.61599999627481,
+          "maximum": 170.66599999999994,
+          "p95": 92.66599999403957
+        },
+        "seekMs": {
+          "1": {
+            "n": 20,
+            "minimum": 16.5,
+            "median": 30.25,
+            "maximum": 46.19999999552965,
+            "p95": 31.799999997019768
+          },
+          "1800": {
+            "n": 20,
+            "minimum": 135.60000000149012,
+            "median": 140.09999999776483,
+            "maximum": 473.70000000298023,
+            "p95": 273.3999999985099
+          },
+          "3599": {
+            "n": 20,
+            "minimum": 218.29999999701977,
+            "median": 230.75,
+            "maximum": 584,
+            "p95": 442.3999999985099
+          }
+        },
+        "volumeReadBytes": {
+          "n": 20,
+          "minimum": 0,
+          "median": 9240576.0,
+          "maximum": 76742656,
+          "p95": 47316992
+        },
+        "sampledPeakDelta": null
+      },
+      {
+        "sizeGB": 10,
+        "phase": "fresh-browser",
+        "attempted": 20,
+        "failures": 0,
+        "openMs": {
+          "n": 20,
+          "minimum": 354.1000000014901,
+          "median": 404.1500000029802,
+          "maximum": 1682.3,
+          "p95": 1185.7000000029802
+        },
+        "seekMs": {
+          "1": {
+            "n": 20,
+            "minimum": 48.399999998509884,
+            "median": 88.04999999701977,
+            "maximum": 112.5,
+            "p95": 112.39999999850988
+          },
+          "1800": {
+            "n": 20,
+            "minimum": 122.29999999701977,
+            "median": 141.0,
+            "maximum": 560.9000000059605,
+            "p95": 437.6000000014901
+          },
+          "3599": {
+            "n": 20,
+            "minimum": 191.09999999403954,
+            "median": 232.5000000037253,
+            "maximum": 448.79999999701977,
+            "p95": 327
+          }
+        },
+        "volumeReadBytes": {
+          "n": 20,
+          "minimum": 62528000,
+          "median": 115902976.0,
+          "maximum": 173702144,
+          "p95": 142920192
+        },
+        "sampledPeakDelta": null
+      },
+      {
+        "sizeGB": 10,
+        "phase": "immediate-reopen",
+        "attempted": 20,
+        "failures": 0,
+        "openMs": {
+          "n": 20,
+          "minimum": 71.03199999999993,
+          "median": 89.06600000074502,
+          "maximum": 453.5000000029802,
+          "p95": 439.4000000000001
+        },
+        "seekMs": {
+          "1": {
+            "n": 20,
+            "minimum": 18.5,
+            "median": 29.649999998509884,
+            "maximum": 42.70000000298023,
+            "p95": 31.399999998509884
+          },
+          "1800": {
+            "n": 20,
+            "minimum": 131.89999999850988,
+            "median": 139.75,
+            "maximum": 274.8999999985099,
+            "p95": 149.69999999552965
+          },
+          "3599": {
+            "n": 20,
+            "minimum": 228.5,
+            "median": 231.10000000149012,
+            "maximum": 680.3000000044703,
+            "p95": 560.8999999985099
+          }
+        },
+        "volumeReadBytes": {
+          "n": 20,
+          "minimum": 65536,
+          "median": 20054016.0,
+          "maximum": 69681152,
+          "p95": 50692096
+        },
+        "sampledPeakDelta": null
+      }
+    ]
+  },
+  "random-native-memory": {
+    "previewURL": "http://127.0.0.1:4173",
+    "cachePreparation": "uncontrolled",
+    "groups": [
+      {
+        "sizeGB": 1,
+        "phase": "fresh-browser",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 7242.29999999702,
+          "median": 7242.29999999702,
+          "maximum": 7242.29999999702
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 104.39999999850988,
+            "median": 104.39999999850988,
+            "maximum": 104.39999999850988
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 497.70000000298023,
+            "median": 497.70000000298023,
+            "maximum": 497.70000000298023
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 865.8999999985099,
+            "median": 865.8999999985099,
+            "maximum": 865.8999999985099
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 161297408,
+          "median": 161297408,
+          "maximum": 161297408
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 249561088,
+          "median": 249561088,
+          "maximum": 249561088
+        }
+      },
+      {
+        "sizeGB": 1,
+        "phase": "immediate-reopen",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 2569.0000000014898,
+          "median": 2569.0000000014898,
+          "maximum": 2569.0000000014898
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 48.600000001490116,
+            "median": 48.600000001490116,
+            "maximum": 48.600000001490116
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 269.20000000298023,
+            "median": 269.20000000298023,
+            "maximum": 269.20000000298023
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 443.30000000447035,
+            "median": 443.30000000447035,
+            "maximum": 443.30000000447035
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 163592192,
+          "median": 163592192,
+          "maximum": 163592192
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 253304832,
+          "median": 253304832,
+          "maximum": 253304832
+        }
+      },
+      {
+        "sizeGB": 10,
+        "phase": "fresh-browser",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 497.0999999985097,
+          "median": 497.0999999985097,
+          "maximum": 497.0999999985097
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 43.600000001490116,
+            "median": 43.600000001490116,
+            "maximum": 43.600000001490116
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 6522.29999999702,
+            "median": 6522.29999999702,
+            "maximum": 6522.29999999702
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 5884.19999999553,
+            "median": 5884.19999999553,
+            "maximum": 5884.19999999553
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 173574656,
+          "median": 173574656,
+          "maximum": 173574656
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 267550720,
+          "median": 267550720,
+          "maximum": 267550720
+        }
+      },
+      {
+        "sizeGB": 10,
+        "phase": "immediate-reopen",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 104.66599999553,
+          "median": 104.66599999553,
+          "maximum": 104.66599999553
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 29.700000002980232,
+            "median": 29.700000002980232,
+            "maximum": 29.700000002980232
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 230.09999999403954,
+            "median": 230.09999999403954,
+            "maximum": 230.09999999403954
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 563.8000000044703,
+            "median": 563.8000000044703,
+            "maximum": 563.8000000044703
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 54702080,
+          "median": 54702080,
+          "maximum": 54702080
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 331382784,
+          "median": 331382784,
+          "maximum": 331382784
+        }
+      }
+    ]
+  },
+  "random-range-memory": {
+    "previewURL": "http://127.0.0.1:4173/#preview=range",
+    "cachePreparation": "uncontrolled",
+    "groups": [
+      {
+        "sizeGB": 1,
+        "phase": "fresh-browser",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 4265.90000000149,
+          "median": 4265.90000000149,
+          "maximum": 4265.90000000149
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 500.69999999552965,
+            "median": 500.69999999552965,
+            "maximum": 500.69999999552965
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 2287.1999999955297,
+            "median": 2287.1999999955297,
+            "maximum": 2287.1999999955297
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 4285.79999999702,
+            "median": 4285.79999999702,
+            "maximum": 4285.79999999702
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 199567360,
+          "median": 199567360,
+          "maximum": 199567360
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 222871552,
+          "median": 222871552,
+          "maximum": 222871552
+        }
+      },
+      {
+        "sizeGB": 1,
+        "phase": "immediate-reopen",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 2066.3300000029794,
+          "median": 2066.3300000029794,
+          "maximum": 2066.3300000029794
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 416.5,
+            "median": 416.5,
+            "maximum": 416.5
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 230.5,
+            "median": 230.5,
+            "maximum": 230.5
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 768.5,
+            "median": 768.5,
+            "maximum": 768.5
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 243767296,
+          "median": 243767296,
+          "maximum": 243767296
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 226619392,
+          "median": 226619392,
+          "maximum": 226619392
+        }
+      },
+      {
+        "sizeGB": 10,
+        "phase": "fresh-browser",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 414.30000000447035,
+          "median": 414.30000000447035,
+          "maximum": 414.30000000447035
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 149.89999999850988,
+            "median": 149.89999999850988,
+            "maximum": 149.89999999850988
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 267.29999999701977,
+            "median": 267.29999999701977,
+            "maximum": 267.29999999701977
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 444.20000000298023,
+            "median": 444.20000000298023,
+            "maximum": 444.20000000298023
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 151269376,
+          "median": 151269376,
+          "maximum": 151269376
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 348880896,
+          "median": 348880896,
+          "maximum": 348880896
+        }
+      },
+      {
+        "sizeGB": 10,
+        "phase": "immediate-reopen",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 787.0999999985097,
+          "median": 787.0999999985097,
+          "maximum": 787.0999999985097
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 399.8999999985099,
+            "median": 399.8999999985099,
+            "maximum": 399.8999999985099
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 8945.09999999404,
+            "median": 8945.09999999404,
+            "maximum": 8945.09999999404
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 3705.2999999970198,
+            "median": 3705.2999999970198,
+            "maximum": 3705.2999999970198
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 847972864,
+          "median": 847972864,
+          "maximum": 847972864
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 351764480,
+          "median": 351764480,
+          "maximum": 351764480
+        }
+      }
+    ]
+  },
+  "random-gpu-memory": {
+    "previewURL": "http://127.0.0.1:4173",
+    "cachePreparation": "uncontrolled",
+    "groups": [
+      {
+        "sizeGB": 1,
+        "phase": "fresh-browser",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 170.29999999850997,
+          "median": 170.29999999850997,
+          "maximum": 170.29999999850997
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 45.20000000298023,
+            "median": 45.20000000298023,
+            "maximum": 45.20000000298023
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 165.89999999850988,
+            "median": 165.89999999850988,
+            "maximum": 165.89999999850988
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 214.60000000149012,
+            "median": 214.60000000149012,
+            "maximum": 214.60000000149012
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 0,
+          "median": 0,
+          "maximum": 0
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 256012288,
+          "median": 256012288,
+          "maximum": 256012288
+        }
+      },
+      {
+        "sizeGB": 1,
+        "phase": "immediate-reopen",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 86.3660000029804,
+          "median": 86.3660000029804,
+          "maximum": 86.3660000029804
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 29.400000005960464,
+            "median": 29.400000005960464,
+            "maximum": 29.400000005960464
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 149.70000000298023,
+            "median": 149.70000000298023,
+            "maximum": 149.70000000298023
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 231.5,
+            "median": 231.5,
+            "maximum": 231.5
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 0,
+          "median": 0,
+          "maximum": 0
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 271716352,
+          "median": 271716352,
+          "maximum": 271716352
+        }
+      },
+      {
+        "sizeGB": 10,
+        "phase": "fresh-browser",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 164.39999999701968,
+          "median": 164.39999999701968,
+          "maximum": 164.39999999701968
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 60.899999998509884,
+            "median": 60.899999998509884,
+            "maximum": 60.899999998509884
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 127.30000000447035,
+            "median": 127.30000000447035,
+            "maximum": 127.30000000447035
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 225.10000000149012,
+            "median": 225.10000000149012,
+            "maximum": 225.10000000149012
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 0,
+          "median": 0,
+          "maximum": 0
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 340320256,
+          "median": 340320256,
+          "maximum": 340320256
+        }
+      },
+      {
+        "sizeGB": 10,
+        "phase": "immediate-reopen",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 70.76600000000008,
+          "median": 70.76600000000008,
+          "maximum": 70.76600000000008
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 18.200000002980232,
+            "median": 18.200000002980232,
+            "maximum": 18.200000002980232
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 143.70000000298023,
+            "median": 143.70000000298023,
+            "maximum": 143.70000000298023
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 225.10000000149012,
+            "median": 225.10000000149012,
+            "maximum": 225.10000000149012
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 0,
+          "median": 0,
+          "maximum": 0
+        },
+        "sampledPeakDelta": {
+          "n": 1,
+          "minimum": 370860032,
+          "median": 370860032,
+          "maximum": 370860032
+        }
+      }
+    ]
+  },
+  "random-range": {
+    "previewURL": "http://127.0.0.1:4173/#preview=range",
+    "cachePreparation": "uncontrolled",
+    "groups": [
+      {
+        "sizeGB": 1,
+        "phase": "fresh-browser",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 370.2,
+          "median": 370.2,
+          "maximum": 370.2
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 58,
+            "median": 58,
+            "maximum": 58
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 139.69999999552965,
+            "median": 139.69999999552965,
+            "maximum": 139.69999999552965
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 229.10000000149012,
+            "median": 229.10000000149012,
+            "maximum": 229.10000000149012
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 0,
+          "median": 0,
+          "maximum": 0
+        },
+        "sampledPeakDelta": null
+      },
+      {
+        "sizeGB": 1,
+        "phase": "immediate-reopen",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 203.19999999701986,
+          "median": 203.19999999701986,
+          "maximum": 203.19999999701986
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 23.600000001490116,
+            "median": 23.600000001490116,
+            "maximum": 23.600000001490116
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 145.39999999850988,
+            "median": 145.39999999850988,
+            "maximum": 145.39999999850988
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 233.19999999552965,
+            "median": 233.19999999552965,
+            "maximum": 233.19999999552965
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 0,
+          "median": 0,
+          "maximum": 0
+        },
+        "sampledPeakDelta": null
+      },
+      {
+        "sizeGB": 10,
+        "phase": "fresh-browser",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 467.5000000014901,
+          "median": 467.5000000014901,
+          "maximum": 467.5000000014901
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 123.5,
+            "median": 123.5,
+            "maximum": 123.5
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 119.69999999552965,
+            "median": 119.69999999552965,
+            "maximum": 119.69999999552965
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 711.7999999970198,
+            "median": 711.7999999970198,
+            "maximum": 711.7999999970198
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 0,
+          "median": 0,
+          "maximum": 0
+        },
+        "sampledPeakDelta": null
+      },
+      {
+        "sizeGB": 10,
+        "phase": "immediate-reopen",
+        "attempted": 1,
+        "failures": 0,
+        "openMs": {
+          "n": 1,
+          "minimum": 271.3999999985099,
+          "median": 271.3999999985099,
+          "maximum": 271.3999999985099
+        },
+        "seekMs": {
+          "1": {
+            "n": 1,
+            "minimum": 29.30000000447035,
+            "median": 29.30000000447035,
+            "maximum": 29.30000000447035
+          },
+          "1800": {
+            "n": 1,
+            "minimum": 244,
+            "median": 244,
+            "maximum": 244
+          },
+          "3599": {
+            "n": 1,
+            "minimum": 482.6000000014901,
+            "median": 482.6000000014901,
+            "maximum": 482.6000000014901
+          }
+        },
+        "volumeReadBytes": {
+          "n": 1,
+          "minimum": 0,
+          "median": 0,
+          "maximum": 0
+        },
+        "sampledPeakDelta": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "trials": [
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.5,
+      "paintProxyMs": 26.5,
+      "trust": "Verifying source… 4%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.5999999940395355,
+      "paintProxyMs": 26,
+      "trust": "Verifying source… 5%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.20000000298023224,
+      "paintProxyMs": 29.100000001490116,
+      "trust": "Verifying source… 6%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.10000000149011612,
+      "paintProxyMs": 28,
+      "trust": "Verifying source… 7%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.20000000298023224,
+      "paintProxyMs": 30,
+      "trust": "Verifying source… 8%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.19999999552965164,
+      "paintProxyMs": 31.69999999552965,
+      "trust": "Verifying source… 9%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.29999999701976776,
+      "paintProxyMs": 28.899999998509884,
+      "trust": "Verifying source… 10%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.10000000149011612,
+      "paintProxyMs": 28,
+      "trust": "Verifying source… 11%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.10000000149011612,
+      "paintProxyMs": 39.899999998509884,
+      "trust": "Verifying source… 11%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.19999999552965164,
+      "paintProxyMs": 26.799999997019768,
+      "trust": "Verifying source… 13%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.3999999985098839,
+      "paintProxyMs": 28.299999997019768,
+      "trust": "Verifying source… 14%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 1.3000000044703484,
+      "paintProxyMs": 42.100000001490116,
+      "trust": "Verifying source… 14%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.3999999985098839,
+      "paintProxyMs": 19.600000001490116,
+      "trust": "Verifying source… 16%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.10000000149011612,
+      "paintProxyMs": 31.100000001490116,
+      "trust": "Verifying source… 16%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.29999999701976776,
+      "paintProxyMs": 38.600000001490116,
+      "trust": "Verifying source… 17%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.19999999552965164,
+      "paintProxyMs": 26.799999997019768,
+      "trust": "Verifying source… 18%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.20000000298023224,
+      "paintProxyMs": 28.100000001490116,
+      "trust": "Verifying source… 19%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.20000000298023224,
+      "paintProxyMs": 39.100000001490116,
+      "trust": "Verifying source… 20%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.20000000298023224,
+      "paintProxyMs": 27.80000000447035,
+      "trust": "Verifying source… 21%"
+    },
+    {
+      "duration": "00:59:50.000",
+      "canUndo": true,
+      "commitMs": 0.10000000149011612,
+      "paintProxyMs": 27,
+      "trust": "Verifying source… 22%"
+    }
+  ],
+  "seeks": [
+    {
+      "time": 1,
+      "frame": 25,
+      "elapsedMs": 28.100000001490116
+    },
+    {
+      "time": 1800,
+      "frame": 45000,
+      "elapsedMs": 18.100000001490116
+    },
+    {
+      "time": 3599,
+      "frame": 89975,
+      "elapsedMs": 31.799999997019768
+    }
+  ],
+  "errors": [],
+  "browser": "159.0.8154.6",
+  "splice": [
+    [
+      34740,
+      1056.9
+    ],
+    [
+      34741,
+      1168.6
+    ],
+    [
+      34742,
+      1201.9
+    ],
+    [
+      34743,
+      1251.9
+    ],
+    [
+      34744,
+      1285.2
+    ],
+    [
+      34745,
+      1335.2
+    ],
+    [
+      34746,
+      1368.6
+    ],
+    [
+      34747,
+      1401.9
+    ],
+    [
+      34748,
+      1451.9
+    ],
+    [
+      34749,
+      1485.2
+    ],
+    [
+      34750,
+      1535.2
+    ],
+    [
+      35000,
+      1549.1
+    ],
+    [
+      35001,
+      1651.9
+    ],
+    [
+      35002,
+      1701.9
+    ],
+    [
+      35003,
+      1735.2
+    ],
+    [
+      35004,
+      1785.2
+    ],
+    [
+      35005,
+      1818.6
+    ],
+    [
+      35006,
+      1851.9
+    ],
+    [
+      35007,
+      1901.9
+    ],
+    [
+      35008,
+      1935.2
+    ],
+    [
+      35009,
+      1985.2
+    ],
+    [
+      35010,
+      2018.5
+    ],
+    [
+      35011,
+      2051.9
+    ],
+    [
+      35012,
+      2101.9
+    ],
+    [
+      35013,
+      2135.2
+    ]
+  ],
+  "projectBytes": 407,
+  "restartUndo": "passed"
+}
